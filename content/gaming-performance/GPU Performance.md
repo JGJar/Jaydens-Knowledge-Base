@@ -31,6 +31,20 @@ When checking GPU performance, I pay attention to temperatures, utilization, and
 
 > A powerful GPU is important, but the rest of the computer also affects gaming performance.
 
+
+## RTX 4070 Super Performance Comparison
+
+The chart below compares the RTX 4070 Super with the RTX 3070 and RTX 2070 across several games. It shows how newer graphics cards improve gaming performance and how NVIDIA Frame Generation affects frame rates.
+
+![[rtx-4070-super-performance.png]]
+
+
+## NVIDIA FrameView User Guide
+
+The NVIDIA FrameView User Guide explains how to measure gaming performance, frame rates, frame times, and power consumption. These measurements help compare graphics cards and understand how a GPU performs during gaming.
+
+![[nvidia-frameview-user-guide.pdf]]
+
 ### Related Topics
 
 - [[Understanding FPS]]
