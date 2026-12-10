@@ -49,8 +49,9 @@ I have also noticed that case fans are important for maintaining airflow. A fail
 *Diagram showing how case fans move cool air into a gaming PC and push warm air out to maintain proper airflow.*
 ### Related Topics
 
-- [[Understanding FPS]]
-- [[GPU Performance]]
 - [[CPU Performance]]
-- [[Graphics Settings]]
-- [[gaming-performance/index|Back to Gaming Performance Index]]
+- [[GPU Performance]]
+- [[PC Cases and Airflow]]
+- [[Performance Monitoring Tools]]
+- [[Overheating and Thermal Issues]]
+- [[gaming-performance/index|Gaming Performance Index]]

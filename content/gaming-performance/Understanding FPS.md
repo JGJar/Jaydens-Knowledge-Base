@@ -40,5 +40,5 @@ When building or upgrading a gaming PC, FPS is one of the main things I consider
 - [[GPU Performance]]
 - [[CPU Performance]]
 - [[Graphics Settings]]
-- [[PC Temperature and Cooling]]
-- [[gaming-performance/index|Back to Gaming Performance Index]]
+- [[Performance Monitoring Tools]]
+- [[gaming-performance/index|Gaming Performance Index]]

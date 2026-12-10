@@ -45,8 +45,8 @@ Both components need to work together efficiently. Upgrading only one component 
 
 ### Related Topics
 
-- [[Understanding FPS]]
 - [[GPU Performance]]
+- [[Understanding FPS]]
 - [[Graphics Settings]]
 - [[PC Temperature and Cooling]]
-- [[gaming-performance/index|Back to Gaming Performance Index]]
+- [[gaming-performance/index|Gaming Performance Index]]

@@ -47,8 +47,9 @@ The NVIDIA FrameView User Guide explains how to measure gaming performance, fram
 
 ### Related Topics
 
-- [[Understanding FPS]]
 - [[CPU Performance]]
 - [[Graphics Settings]]
+- [[Understanding FPS]]
+- [[GPU Drivers and Software]]
 - [[PC Temperature and Cooling]]
-- [[gaming-performance/index|Back to Gaming Performance Index]]
+- [[gaming-performance/index|Gaming Performance Index]]

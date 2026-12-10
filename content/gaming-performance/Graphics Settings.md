@@ -45,8 +45,9 @@ With my RTX 4070 Super, I have access to features such as ray tracing and DLSS. 
 
 ### Related Topics
 
-- [[Understanding FPS]]
 - [[GPU Performance]]
+- [[Understanding FPS]]
 - [[CPU Performance]]
+- [[Game Optimization Software]]
 - [[PC Temperature and Cooling]]
-- [[gaming-performance/index|Back to Gaming Performance Index]]
+- [[gaming-performance/index|Gaming Performance Index]]

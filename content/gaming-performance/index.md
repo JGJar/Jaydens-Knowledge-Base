@@ -24,3 +24,11 @@ This section of my PC Gaming Knowledge Base focuses on understanding and improvi
 ## About This Section
 
 The goal of this section is to provide useful information for PC gamers who want to understand their hardware and improve their gaming experience. Each topic connects to the others because gaming performance depends on multiple components working together.
+
+### Related Categories
+
+- [[pc-building/index|PC Building]]
+- [[pc-hardware/index|PC Hardware]]
+- [[pc-gaming-software/index|PC Gaming Software]]
+- [[peripherals/index|Peripherals]]
+- [[troubleshooting/index|Troubleshooting]]
