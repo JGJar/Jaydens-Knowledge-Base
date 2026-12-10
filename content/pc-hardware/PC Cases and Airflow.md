@@ -1,4 +1,7 @@
-
+---
+title: PC Cases and Airflow
+date: 2026-12-09
+---
 # PC Cases and Airflow
 
 ## Introduction

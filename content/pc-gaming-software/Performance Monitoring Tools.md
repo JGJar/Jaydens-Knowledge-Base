@@ -1,4 +1,7 @@
-
+---
+title: Performance Monitoring Tools
+date: 2026-12-09
+---
 # Performance Monitoring Tools
 
 Performance monitoring tools help PC gamers track how their computer performs while running games and applications. These programs display information about hardware usage, temperatures, frame rates, and system performance. Monitoring this information helps identify performance problems and determine whether hardware is operating properly.

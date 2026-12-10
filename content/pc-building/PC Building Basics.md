@@ -1,4 +1,7 @@
-
+---
+title: PC Building Basics
+date: 2026-12-09
+---
 # PC Building Basics
 
 Building a gaming PC involves selecting individual hardware components and assembling them into one working system. Each component has a specific role, and the parts must work together to provide reliable performance.

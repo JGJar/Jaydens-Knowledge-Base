@@ -1,4 +1,7 @@
-
+---
+title: Choosing a Motherboard
+date: 2026-12-09
+---
 # Choosing a Motherboard
 
 The motherboard is the main circuit board in a gaming PC. It connects the processor, memory, graphics card, storage devices, and other hardware. Choosing the right motherboard is important because it determines which components a system supports.

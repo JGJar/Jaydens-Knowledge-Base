@@ -1,3 +1,7 @@
+---
+title: CPU Performance
+date: 2026-11-21
+---
 # Understanding CPU Performance
 
 ## What Does a CPU Do?

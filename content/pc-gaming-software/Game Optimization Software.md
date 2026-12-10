@@ -1,4 +1,7 @@
-
+---
+title: Game Optimization Software
+date: 2026-12-09
+---
 # Game Optimization Software
 
 Game optimization software helps PC gamers improve their gaming experience by adjusting system settings, managing background processes, and optimizing graphics performance. These tools help users get better performance from their existing hardware.

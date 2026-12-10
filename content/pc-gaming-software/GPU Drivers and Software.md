@@ -1,4 +1,7 @@
-
+---
+title: GPU Drivers and Software
+date: 2026-12-09
+---
 # GPU Drivers and Software
 
 Graphics Processing Unit (GPU) drivers and software help a computer communicate with its graphics card. They allow games and applications to use the GPU properly while providing tools for managing graphics settings, monitoring performance, and installing updates.

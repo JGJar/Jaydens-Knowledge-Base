@@ -1,3 +1,7 @@
+---
+title: GPU Performance
+date: 2026-11-21
+---
 # Understanding GPU Performance
 
 ## What Does a GPU Do?

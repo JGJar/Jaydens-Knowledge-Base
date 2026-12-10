@@ -1,4 +1,7 @@
-
+---
+title: PC Startup Problems
+date: 2026-12-09
+---
 # PC Startup Problems
 
 PC startup problems occur when a computer fails to turn on, complete its boot process, or load the operating system. These issues can result from hardware failures, power problems, firmware settings, or software errors.

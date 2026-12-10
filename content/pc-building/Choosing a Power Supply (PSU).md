@@ -1,5 +1,7 @@
-
-
+---
+title: Choosing a Power Supply (PSU)
+date: 2026-12-09
+---
 # Choosing a Power Supply
 
 The Power Supply Unit (PSU) provides electricity to every component in a gaming PC. It converts power from a wall outlet into the voltages required by the CPU, GPU, motherboard, storage drives, and other hardware.

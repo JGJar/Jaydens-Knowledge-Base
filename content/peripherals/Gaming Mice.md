@@ -1,4 +1,7 @@
-
+---
+title: Gaming Mice
+date: 2026-12-09
+---
 # Gaming Mice
 
 Gaming mice are designed to provide accurate tracking, quick response times, and comfortable control during gameplay. Different models offer features such as adjustable sensitivity, programmable buttons, and customizable designs.

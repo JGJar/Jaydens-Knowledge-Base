@@ -1,4 +1,7 @@
-
+---
+title: Choosing PC Storage
+date: 2026-12-09
+---
 # Choosing PC Storage
 
 Storage is an important part of a gaming PC because it holds the operating system, games, applications, and personal files. Choosing the right storage device affects loading times, available space, and how quickly files transfer.

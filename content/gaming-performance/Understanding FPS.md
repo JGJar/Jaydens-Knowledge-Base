@@ -1,3 +1,7 @@
+---
+title: Understanding FPS
+date: 2026-11-21
+---
 # Understanding Frames Per Second (FPS)
 
 ## What Is FPS?

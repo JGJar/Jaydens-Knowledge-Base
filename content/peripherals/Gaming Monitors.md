@@ -1,4 +1,7 @@
-
+---
+title: Gaming Monitors
+date: 2026-12-09
+---
 # Gaming Monitors
 
 Gaming monitors are designed to display smooth motion, clear images, and responsive gameplay. Different monitors offer features that affect visual quality, refresh rates, and overall gaming performance.

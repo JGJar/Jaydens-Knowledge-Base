@@ -1,4 +1,7 @@
-
+---
+title: BIOS and UEFI Basics
+date: 2026-12-09
+---
 # BIOS and UEFI Basics
 
 ## Introduction

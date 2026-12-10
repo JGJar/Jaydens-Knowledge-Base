@@ -1,5 +1,6 @@
 ---
 title: Gaming Performance
+date: 2026-11-21
 ---
 # Gaming Performance
 

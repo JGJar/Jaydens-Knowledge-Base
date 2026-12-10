@@ -1,4 +1,7 @@
-
+---
+title: Overheating and Thermal Issues
+date: 2026-12-09
+---
 # Overheating and Thermal Issues
 
 Overheating occurs when computer components generate more heat than the cooling system can remove. Excessive temperatures can cause reduced performance, unexpected shutdowns, and hardware instability.

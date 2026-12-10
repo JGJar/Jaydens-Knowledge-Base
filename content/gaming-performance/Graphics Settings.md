@@ -1,3 +1,7 @@
+---
+title: Graphics Settings
+date: 2026-11-21
+---
 # Understanding Graphics Settings
 
 ## How Graphics Settings Affect Gaming

@@ -1,3 +1,7 @@
+---
+title: PC Temperature and Cooling
+date: 2026-11-21
+---
 # PC Temperature and Cooling
 
 ## Why PC Cooling Matters

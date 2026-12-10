@@ -1,5 +1,7 @@
-
-
+---
+title: Choosing RAM for Gaming
+date: 2026-12-09
+---
 # Choosing RAM for Gaming
 
 Random Access Memory (RAM) is an important part of a gaming PC. It temporarily stores information that the processor needs while running games and applications. Having enough RAM helps a computer handle games, background programs, and multitasking without unnecessary slowdowns.

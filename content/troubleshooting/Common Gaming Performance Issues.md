@@ -1,4 +1,7 @@
-
+---
+title: Common Gaming Performance Issues
+date: 2026-12-09
+---
 # Common Gaming Performance Issues
 
 Gaming performance issues can affect how smoothly games run and how reliably they operate. Problems such as stuttering, frame rate drops, and unexpected crashes can make games difficult to play. Identifying the cause helps users find the right solution.

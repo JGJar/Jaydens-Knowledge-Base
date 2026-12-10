@@ -1,4 +1,7 @@
-
+---
+title: CPU and GPU Compatibility
+date: 2026-12-09
+---
 # CPU and GPU Compatibility
 
 The CPU and GPU are two of the most important components in a gaming PC. Both affect gaming performance, but they handle different tasks. Choosing a processor and graphics card that work well together helps create a balanced system.

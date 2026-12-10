@@ -1,4 +1,7 @@
-
+---
+title: Gaming Keyboards
+date: 2026-12-09
+---
 # Gaming Keyboards
 
 Gaming keyboards are designed to provide responsive input, durability, and comfort during gameplay. They come in different layouts and switch types, each offering different features for gaming and everyday computer use.

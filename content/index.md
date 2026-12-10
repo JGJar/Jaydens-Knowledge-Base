@@ -1,5 +1,6 @@
 ---
 title: PC Gaming Guide
+date: 2026-11-21
 ---
 # PC Gaming Guide
 

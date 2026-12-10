@@ -1,5 +1,6 @@
 ---
 title: PC Hardware
+date: 2026-12-09
 ---
 ## PC Hardware
 

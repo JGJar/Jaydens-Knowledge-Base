@@ -1,4 +1,7 @@
-
+---
+title: Game Launchers
+date: 2026-12-09
+---
 # Game Launchers
 
 Game launchers are software applications used to purchase, download, install, update, and manage PC games. Most PC gamers use multiple launchers because different publishers and platforms distribute their games through separate services.

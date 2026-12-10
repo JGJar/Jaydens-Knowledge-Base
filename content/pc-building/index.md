@@ -1,5 +1,6 @@
 ---
 title: Building a Gaming PC
+date: 2026-12-09
 ---
 ## Building a Gaming PC
 

@@ -1,5 +1,6 @@
 ---
 title: Gaming Peripherals
+date: 2026-12-09
 ---
 ## Gaming Peripherals
 
